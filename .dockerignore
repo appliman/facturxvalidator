@@ -5,3 +5,5 @@
 **/obj
 data/uploads/*
 !data/uploads/.gitkeep
+
+**/appsettings.local.json
